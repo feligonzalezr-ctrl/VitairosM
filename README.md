@@ -1,3 +1,5 @@
+url: https://github.com/feligonzalezr-ctrl/VitairosM
+
 # VITAIROS-M – Experiencia móvil de orientación y acompañamiento (MVP académico)
 
 Proyecto de **DSY1105 Desarrollo de Aplicaciones Móviles (DuocUC)**, basado en el caso VITAIROS-M (VITAIROS SpA, CITT Duoc UC Valparaíso).
