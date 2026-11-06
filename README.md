@@ -4,7 +4,7 @@ url: https://github.com/feligonzalezr-ctrl/VitairosM
 
 Proyecto de **DSY1105 Desarrollo de Aplicaciones Móviles (DuocUC)**, basado en el caso VITAIROS-M (VITAIROS SpA, CITT Duoc UC Valparaíso).
 
-**Integrantes:** _(completar)_ · **Equipo N°:** _(completar)_
+**Integrantes:** Felipe Gonzalez · **Equipo N°:** 17
 
 > MVP con datos ficticios o sintéticos. VITAIROS-M no diagnostica, no entrega terapia ni reemplaza la atención profesional.
 
